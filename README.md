@@ -63,6 +63,7 @@ Leet Code Problem solutions
 | [2109-adding-spaces-to-a-string](https://github.com/rashid16072005-bit/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rashid16072005-bit/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/rashid16072005-bit/LeetCode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2256-minimum-average-difference](https://github.com/rashid16072005-bit/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/rashid16072005-bit/LeetCode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2614-prime-in-diagonal](https://github.com/rashid16072005-bit/LeetCode/tree/master/2614-prime-in-diagonal) |
 | [2733-neither-minimum-nor-maximum](https://github.com/rashid16072005-bit/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
@@ -370,6 +371,7 @@ Leet Code Problem solutions
 | [0724-find-pivot-index](https://github.com/rashid16072005-bit/LeetCode/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rashid16072005-bit/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1732-find-the-highest-altitude](https://github.com/rashid16072005-bit/LeetCode/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/rashid16072005-bit/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/rashid16072005-bit/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/rashid16072005-bit/LeetCode/tree/master/3904-smallest-stable-index-ii) |
 ## Merge Sort
